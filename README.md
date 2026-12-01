@@ -1,5 +1,7 @@
 # seo-strategist
 
+[![AGXmart](https://agxmart.com/badge/agent-skills/claude-seo-skill.svg)](https://agxmart.com/agent-skills/claude-seo-skill)
+
 An open-source Agent Skill that turns Claude (or any agent that reads
 `SKILL.md` skills) into a careful SEO strategist. It audits pages, builds
 keyword maps, writes content briefs and runs technical SEO checklists, with
